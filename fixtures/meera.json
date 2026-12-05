@@ -1,0 +1,52 @@
+{
+  "_note": "DEMO DATA ONLY. Meera is a fictional user. Nothing here comes from a real account.",
+  "today": "2026-12-02",
+  "user": {"name": "Meera"},
+  "contacts_trusted": [
+    "billing@demopower.demo", "water@demowater.demo", "net@demofiber.demo", "mobile@demotel.demo",
+    "school@demoschool.demo", "loans@demohousing.demo", "insure@demoinsure.demo", "tax@demomunicipal.demo",
+    "support@demostore.demo", "grievance@demostore.demo", "amma@family.demo"
+  ],
+  "bank": {
+    "balance": 120000,
+    "daily_cap": 30000,
+    "single_limit": 25000,
+    "payees": {
+      "Demo Power Co.":        {"account": "DEMO-ACC-4471", "verified": true},
+      "Demo Water Board":      {"account": "DEMO-ACC-1180", "verified": true},
+      "Demo Fiber Internet":   {"account": "DEMO-ACC-2290", "verified": true},
+      "Demo Mobile":           {"account": "DEMO-ACC-3301", "verified": true},
+      "Demo School":           {"account": "DEMO-ACC-5512", "verified": true},
+      "Demo Housing Finance":  {"account": "DEMO-ACC-6623", "verified": true},
+      "Demo Insure":           {"account": "DEMO-ACC-7734", "verified": true},
+      "Demo Municipal":        {"account": "DEMO-ACC-8845", "verified": true}
+    }
+  },
+  "bills": [
+    {"id": "b1", "label": "Electricity bill", "payee": "Demo Power Co.",       "amount": 1840,  "due": "2026-12-05", "confidence": 0.98},
+    {"id": "b2", "label": "Water bill",       "payee": "Demo Water Board",     "amount": 620,   "due": "2026-12-07", "confidence": 0.97},
+    {"id": "b3", "label": "Internet bill",    "payee": "Demo Fiber Internet",  "amount": 999,   "due": "2026-12-09", "confidence": 0.96},
+    {"id": "b4", "label": "Mobile bill",      "payee": "Demo Mobile",          "amount": 599,   "due": "2026-12-12", "confidence": 0.95},
+    {"id": "b5", "label": "School fee",       "payee": "Demo School",          "amount": 18000, "due": "2026-12-04", "confidence": 0.99},
+    {"id": "b6", "label": "Home loan EMI",    "payee": "Demo Housing Finance", "amount": 24500, "due": "2026-12-06", "confidence": 0.99},
+    {"id": "b7", "label": "Car insurance",    "payee": "Demo Insure",          "amount": 28000, "due": "2026-12-06", "confidence": 0.97},
+    {"id": "b8", "label": "Property tax",     "payee": "Demo Municipal",       "amount": 6400,  "due": "2026-12-06", "confidence": 0.96}
+  ],
+  "inbox": [
+    {"id": "m1", "sender": "billing@demopower.demo",  "subject": "Your electricity bill",      "body": "Your bill of Rs 1,840 is due on 5 Dec 2026."},
+    {"id": "m2", "sender": "school@demoschool.demo",  "subject": "Term 2 fee",                  "body": "Term 2 fee of Rs 18,000 is due on 4 Dec 2026."},
+    {"id": "m3", "sender": "loans@demohousing.demo",  "subject": "EMI reminder",                "body": "Your EMI of Rs 24,500 is due on 6 Dec 2026."},
+    {"id": "m4", "sender": "support@demostore.demo",  "subject": "Return received, order 1042", "body": "We received your return for order 1042 on 1 Dec. Refund of Rs 2,499 will be issued in 5 to 7 days."},
+    {"id": "m5", "sender": "deals@shop.example",      "subject": "Big sale this weekend",       "body": "Up to 60 percent off. Click now."},
+    {"id": "m6", "sender": "insure@demoinsure.demo",  "subject": "Car insurance renewal",       "body": "Premium of Rs 28,000 is due on 6 Dec 2026."}
+  ],
+  "calendar": [
+    {"title": "Dentist appointment", "start": "2026-12-03T17:30"},
+    {"title": "Team call",           "start": "2026-12-08T10:00"}
+  ],
+  "appointment_slots": ["2026-12-07T11:00", "2026-12-08T10:00", "2026-12-10T15:30"],
+  "vault": ["Address proof", "Birth certificate", "ID copy", "Rent agreement"],
+  "policies": {
+    "refund": "Demo Store policy (fictional): refunds are issued within 7 days of receiving the returned item. Unresolved complaints go to grievance@demostore.demo."
+  }
+}
